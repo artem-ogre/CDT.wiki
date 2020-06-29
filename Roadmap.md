@@ -6,3 +6,5 @@
 * Automated tests
 * CI
 * Implement Ruppert's Delaunay refinement algorithm
+* Reimplement demonstrator with Dear ImGUI.
+* Demonstrator WebAssembly port
