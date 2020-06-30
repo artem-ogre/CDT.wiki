@@ -8,3 +8,4 @@
 * Automated tests
 * CI
 * Implement Ruppert's Delaunay refinement algorithm
+* Make it possible to use custom memory allocators?
