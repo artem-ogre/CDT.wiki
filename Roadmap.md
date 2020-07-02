@@ -9,3 +9,5 @@
 * CI
 * Implement Ruppert's Delaunay refinement algorithm
 * Make it possible to use custom memory allocators?
+* Convert to Voronoi representation?
+* the Crust algorithm
