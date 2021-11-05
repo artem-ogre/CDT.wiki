@@ -4,7 +4,7 @@
 * Reimplement demonstrator with Dear ImGUI.
 * Demonstrator WebAssembly port
 * Benchmark and performance comparison with Triangle
-* Profiling-driven performance improvements
+* ~~Profiling-driven performance improvements~~
 * Automated tests
 * ~~CI~~
 * Implement Ruppert's Delaunay refinement algorithm
